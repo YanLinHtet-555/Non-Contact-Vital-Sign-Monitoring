@@ -1,0 +1,23 @@
+# LD2410 Radar Complete Pipeline Dependencies
+# Install: pip install -r requirements.txt
+
+# Serial communication
+pyserial>=3.5
+
+# Data visualization
+matplotlib>=3.7.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Data processing & ML
+pandas>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Deep Learning (optional - for LSTM)
+# tensorflow>=2.13.0
+
+# Note: Install TensorFlow separately if needed:
+#   pip install tensorflow
+# For Apple Silicon Mac:
+#   pip install tensorflow-macos tensorflow-metal
